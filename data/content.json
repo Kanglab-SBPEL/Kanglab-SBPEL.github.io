@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T07:27:47.976Z",
+ "generated": "2026-11-28T19:53:10.843Z",
  "source": "notion",
  "site": {
   "short_name": "KANG LAB",
@@ -202,20 +202,6 @@
      "Yeast engineering"
     ],
     "photo": "assets/img/4c2b1b2951e7.png"
-   },
-   {
-    "name": "Yujin Kim",
-    "role": "Undergraduate researcher",
-    "email": "yujindk1@khu.ac.kr",
-    "research": [],
-    "photo": "assets/img/bdb57a5bf86d.jpg"
-   },
-   {
-    "name": "Heeje Park",
-    "role": "Undergraduate researcher",
-    "email": "didwlsch0609@khu.ac.kr",
-    "research": [],
-    "photo": "assets/img/9998e2184a00.png"
    }
   ],
   "alumni": [
@@ -237,6 +223,14 @@
    }
   ],
   "former": [
+   {
+    "name": "Yujin Kim",
+    "info": "Undergraduate researcher / 2026.09-2026.12"
+   },
+   {
+    "name": "Heeje Park",
+    "info": "Undergraduate researcher / 2026.09-2026.12"
+   },
    {
     "name": "Nahyeon Kwon",
     "info": "Undergraduate researcher / 2025.06-2026.02"
