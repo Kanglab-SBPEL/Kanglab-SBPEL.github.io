@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T07:47:49.970Z",
+ "generated": "2026-12-01T01:43:45.034Z",
  "source": "notion",
  "site": {
   "short_name": "KANG LAB",
@@ -163,7 +163,8 @@
     "role": "Graduate researcher [Lab manager]",
     "email": "jang03141@khu.ac.kr",
     "research": [
-     "Microalgae engineering"
+     "Microalgae engineering",
+     "Yeast engineering"
     ],
     "photo": "assets/img/54e83bcd1a3b.jpg"
    },
@@ -202,6 +203,15 @@
      "Yeast engineering"
     ],
     "photo": "assets/img/4c2b1b2951e7.png"
+   },
+   {
+    "name": "Bodam Kim",
+    "role": "Undergraduate researcher",
+    "email": "realow17@khu.ac.kr",
+    "research": [
+     "Yeast engineering"
+    ],
+    "photo": "assets/img/e8a4d1f71532.png"
    }
   ],
   "alumni": [
