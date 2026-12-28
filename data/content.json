@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T22:03:28.547Z",
+ "generated": "2026-12-28T05:53:44.957Z",
  "source": "notion",
  "site": {
   "short_name": "KANG LAB",
@@ -264,6 +264,29 @@
   ]
  },
  "gallery": [
+  {
+   "title": "Merry Christmas KangLab ⛄🎄",
+   "year": "2026",
+   "body": "We held a year-end party with Christmas costumes and a gift exchange.",
+   "layout": "center",
+   "size": "medium",
+   "photos": [
+    {
+     "src": "assets/img/3df8ce2cace7.jpg",
+     "size": "medium"
+    },
+    {
+     "src": "assets/img/fb3ac5055f9a.jpg",
+     "size": "medium"
+    },
+    {
+     "src": "assets/img/88a18a6cb754.jpg",
+     "size": "medium"
+    }
+   ],
+   "slots": 3,
+   "blocks": null
+  },
   {
    "title": " KSBB conference 2026 Fall",
    "year": "",
